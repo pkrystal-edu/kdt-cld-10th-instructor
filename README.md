@@ -15,6 +15,6 @@
 | 2027 01/08 (금) | DB 2 · 조인 · 서브쿼리 · 테이블 설계 | [문제·힌트·시작 파일](student-material/db-02/README.md) | [모범 답안·해설](solutions/db-02/README.md) | 10 |
 | 2027 01/11 (월) | DB 3 · 데이터 변경 · 트랜잭션 · JDBC | [문제·힌트·시작 파일](student-material/db-03/README.md) | [모범 답안·해설](solutions/db-03/README.md) | 8 |
 
-[실습 운영안](REVIEW.md) · [수강생 자료 목차](student-material/README.md)
+[강사진 실습 운영안·사용 가이드](REVIEW.md) · [수강생 자료 목차](student-material/README.md)
 
 강사진 전용입니다. 수강생에게는 승인된 차시의 시작 자료만 별도로 배포합니다.
