@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="224" viewBox="0 0 1120 224" role="img" aria-labelledby="title">
+  <title id="title">데이터베이스 실습</title>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8392CD" stroke-opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="224" fill="#242F52"/>
+  <rect width="1120" height="224" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="51" fill="#D1DBFF" font-size="15" font-weight="700" letter-spacing="2.2">CLOUD WORKBOOK / DATABASE</text>
+    <text x="52" y="134" fill="#F5FBFA" font-size="76" font-weight="700" letter-spacing="-2">DATABASE</text>
+    <text x="56" y="183" fill="#D1DBFF" font-size="25" font-weight="600" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif">조회와 조인부터 트랜잭션·JDBC까지</text>
+  </g>
+  <g fill="none" stroke="#D1DBFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="989" cy="89" rx="36" ry="12"/><path d="M953 89v47c0 7 16 12 36 12s36-5 36-12V89m-72 16c0 7 16 12 36 12s36-5 36-12m-72 16c0 7 16 12 36 12s36-5 36-12"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="224" viewBox="0 0 1120 224" role="img" aria-labelledby="title">
+  <title id="title">Java 실습</title>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#C48765" stroke-opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="224" fill="#402C26"/>
+  <rect width="1120" height="224" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="51" fill="#FFD2B5" font-size="15" font-weight="700" letter-spacing="2.2">CLOUD WORKBOOK / JAVA</text>
+    <text x="52" y="134" fill="#F5FBFA" font-size="76" font-weight="700" letter-spacing="-2">JAVA</text>
+    <text x="56" y="183" fill="#FFD2B5" font-size="25" font-weight="600" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif">개발 환경과 문법부터 람다·스트림까지</text>
+  </g>
+  <g fill="none" stroke="#FFD2B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m963 90-22 22 22 22m47-44 22 22-22 22m-16-55-15 67"/>
+  </g>
+</svg>
