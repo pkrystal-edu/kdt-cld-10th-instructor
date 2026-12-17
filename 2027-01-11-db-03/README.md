@@ -5,7 +5,7 @@
 ## 오늘 할 일
 
 1. [실습문제 열기](실습문제/문제.md)
-2. DBeaver에서 내 PC의 MySQL 8.4에 연결해요. [setup.sql](실습문제/setup.sql)을 실행한 뒤 같은 연결에서 문제별 `query.sql`을 열어요. JDBC 문제는 IntelliJ IDEA에서 `Main.java`를 실행해요.
+2. DBeaver에서 수업 중 등록한 개인 로컬 MySQL 연결을 열어요. [setup.sql](실습문제/setup.sql)을 실행한 뒤 같은 연결에서 문제별 `query.sql`을 열어요. JDBC 문제는 수업에서 준비한 IntelliJ IDEA에서 `Main.java`를 실행해요.
 3. 먼저 직접 풀고, 내 결과를 [해설·모범 코드](해설/해설.md)와 비교해요. 다르게 나온 부분을 고쳐 다시 실행해 보세요.
 
-[전체 실습](../README.md) · [설치와 실행 방법](../학생실습안내.md)
+[전체 실습](../README.md) · [실습 실행 안내](../학생실습안내.md)

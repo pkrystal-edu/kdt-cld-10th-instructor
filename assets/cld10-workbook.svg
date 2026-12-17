@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="224" viewBox="0 0 1120 224" role="img" aria-labelledby="title desc">
+  <title id="title">JAVA / DB · 클라우드 10기 실습</title>
+  <desc id="desc">진한 청록색 모눈 위에 교재 제목과 오른쪽의 연한 청록색 [+] 마크가 배치된 가로형 표지</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 H 0 V 28" fill="none" stroke="#56928F" stroke-width="0.75" stroke-opacity="0.26"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="224" fill="#073C40"/>
+  <rect width="1120" height="224" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="51" fill="#ACDFD6" font-size="15" font-weight="600" letter-spacing="2.2">CLOUD ENGINEERING / WORKBOOK 10</text>
+    <text x="52" y="134" fill="#F1FAF7" font-size="78" font-weight="700" letter-spacing="-2">JAVA / DB</text>
+    <text x="56" y="183" fill="#D1EBE6" font-size="25" font-weight="500" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif">클라우드 10기 실습</text>
+  </g>
+  <g fill="none" stroke="#A5D9D0" stroke-width="2.5" stroke-linecap="square">
+    <path d="M 970 81 H 956 V 143 H 970 M 1010 81 H 1024 V 143 H 1010"/>
+    <path d="M 980 112 H 1000 M 990 102 V 122"/>
+  </g>
+</svg>
